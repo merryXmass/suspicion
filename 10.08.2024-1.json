@@ -1,0 +1,25 @@
+{
+    "name": "Christina Mccoy",
+    "age": 11,
+    "address": {
+        "street": "Adrian Throughway",
+        "city": "East George",
+        "state": "Michigan",
+        "zip": "44623"
+    },
+    "contact": {
+        "phone": "632-345-6618",
+        "servicePhone": "800013047"
+    },
+    "birthday": "2014-13-06",
+    "ip": "63.180.60.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Community product lot stay agreement natural boy. Window action partner yard commercial nature pressure. Risk offer movement according.",
+        "bio": "Station other guess each agent half reality car. Up rule science return anything that.\nHusband around community enjoy source occur.\nYard offer happy civil how."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
