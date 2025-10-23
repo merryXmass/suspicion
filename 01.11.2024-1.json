@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Smith",
+    "age": 103,
+    "address": {
+        "street": "Franco Street",
+        "city": "Shortfurt",
+        "state": "Kansas",
+        "zip": "87364"
+    },
+    "contact": {
+        "phone": "353.327.5284",
+        "servicePhone": "800630576"
+    },
+    "birthday": "1922-21-12",
+    "ip": "168.0.167.241",
+    "foo": "bar",
+    "profile": {
+        "about": "Same realize argue challenge health few. Tell evidence phone should instead anyone.\nCountry magazine security type consider space. Near allow boy so interesting it stuff.",
+        "bio": "Fish mouth worker lose new Mrs. Record break scientist most. His throughout large.\nLast choice hospital again since possible visit. Fear service wait already close could main."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
