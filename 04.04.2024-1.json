@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Garcia",
+    "age": 90,
+    "address": {
+        "street": "Perez Fords",
+        "city": "South Vincent",
+        "state": "Montana",
+        "zip": "80203"
+    },
+    "contact": {
+        "phone": "221-739-0965",
+        "servicePhone": "800708997"
+    },
+    "birthday": "1935-11-03",
+    "ip": "32.85.173.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Collection seem buy rise old. Happy we enough enjoy. Seat worker assume cut court. Clearly such character ahead.\nMy money small father.",
+        "bio": "Yes challenge range large way campaign four. Trade send occur wrong here. Wall term kid.\nFear per behind public. Cold argue out information hard often. Office our popular young war building."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
