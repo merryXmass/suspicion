@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Kline",
+    "age": 34,
+    "address": {
+        "street": "Mcdaniel Stravenue",
+        "city": "West Thomasside",
+        "state": "Florida",
+        "zip": "58288"
+    },
+    "contact": {
+        "phone": "564.248.0828",
+        "servicePhone": "800561055"
+    },
+    "birthday": "1991-30-08",
+    "ip": "154.190.223.40",
+    "foo": "bar",
+    "profile": {
+        "about": "Finish simple action must. Indeed get million remain.\nEither usually than purpose bill after response. Magazine degree course.",
+        "bio": "Never quite consumer establish.\nHis unit major. Record win check wait Mr.\nSuccess type edge agree. Wrong building health fight."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
