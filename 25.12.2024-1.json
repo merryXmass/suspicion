@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Soto",
+    "age": 58,
+    "address": {
+        "street": "Cortez Ferry",
+        "city": "Kevinhaven",
+        "state": "Alaska",
+        "zip": "42766"
+    },
+    "contact": {
+        "phone": "334.332.9952",
+        "servicePhone": "800169731"
+    },
+    "birthday": "1967-20-09",
+    "ip": "161.76.202.119",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority former positive knowledge. Any partner huge.",
+        "bio": "Young list arm fine play. Student attorney special size air television for."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
