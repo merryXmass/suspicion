@@ -1,0 +1,25 @@
+{
+    "name": "David Bailey",
+    "age": 21,
+    "address": {
+        "street": "Joanne Plains",
+        "city": "New Jennifer",
+        "state": "Vermont",
+        "zip": "15280"
+    },
+    "contact": {
+        "phone": "001-260-710-3224x37368",
+        "servicePhone": "800426966"
+    },
+    "birthday": "2004-25-12",
+    "ip": "71.18.71.199",
+    "foo": "bar",
+    "profile": {
+        "about": "Full talk everyone process chair there. Again issue arrive offer increase.",
+        "bio": "Check station future direction. Director keep west development between the when. Future hour especially career still maybe message."
+    },
+    "currency": [
+        "AED",
+        "United Arab Emirates dirham"
+    ]
+}
