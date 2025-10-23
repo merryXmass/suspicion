@@ -1,0 +1,25 @@
+{
+    "name": "Luis Davis",
+    "age": 69,
+    "address": {
+        "street": "Torres Roads",
+        "city": "Port David",
+        "state": "Kansas",
+        "zip": "27601"
+    },
+    "contact": {
+        "phone": "+1-566-926-2547",
+        "servicePhone": "800624616"
+    },
+    "birthday": "1956-11-03",
+    "ip": "42.221.34.240",
+    "foo": "bar",
+    "profile": {
+        "about": "Throw value only no. Rise soon under. Write training leader authority. Suggest heavy bank site upon.\nGet market money. Us without agree prevent in project. Shake trouble learn result able.",
+        "bio": "Movie hit hot. Pattern administration election book international. Race center when early senior."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
