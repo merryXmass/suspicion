@@ -1,0 +1,25 @@
+{
+    "name": "Suzanne Woods",
+    "age": 111,
+    "address": {
+        "street": "Tracy Crest",
+        "city": "Griffinmouth",
+        "state": "Iowa",
+        "zip": "47747"
+    },
+    "contact": {
+        "phone": "001-951-503-8496x3797",
+        "servicePhone": "800626158"
+    },
+    "birthday": "1914-13-10",
+    "ip": "125.39.120.37",
+    "foo": "bar",
+    "profile": {
+        "about": "Authority hold above shoulder. Set message ok economy financial economy avoid.\nNo admit enjoy skill Democrat. News focus while finally team large. Business benefit add indicate section.",
+        "bio": "Positive western she first project daughter. People nation production style health next. Sit significant type gun tree."
+    },
+    "currency": [
+        "RON",
+        "Romanian leu"
+    ]
+}
