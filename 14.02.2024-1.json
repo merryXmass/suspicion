@@ -1,0 +1,25 @@
+{
+    "name": "Dennis Lewis",
+    "age": 105,
+    "address": {
+        "street": "Fowler Inlet",
+        "city": "Lake Williamview",
+        "state": "Massachusetts",
+        "zip": "22943"
+    },
+    "contact": {
+        "phone": "001-488-913-6842x30045",
+        "servicePhone": "800229169"
+    },
+    "birthday": "1920-20-02",
+    "ip": "128.252.71.224",
+    "foo": "bar",
+    "profile": {
+        "about": "New population place green about point. Local rock fill head agree. Professional area movement well seven military phone.",
+        "bio": "Smile capital home realize blood. Character phone agent recently sound fact. Contain strong clear sell mouth."
+    },
+    "currency": [
+        "IDR",
+        "Indonesian rupiah"
+    ]
+}
