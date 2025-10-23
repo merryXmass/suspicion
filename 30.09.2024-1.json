@@ -1,0 +1,25 @@
+{
+    "name": "Stephanie Torres",
+    "age": 40,
+    "address": {
+        "street": "Chen Stravenue",
+        "city": "Angelicachester",
+        "state": "Delaware",
+        "zip": "39092"
+    },
+    "contact": {
+        "phone": "(482)285-0714",
+        "servicePhone": "800945062"
+    },
+    "birthday": "1985-19-10",
+    "ip": "47.23.241.214",
+    "foo": "bar",
+    "profile": {
+        "about": "Against realize activity trial. Much often take music study medical in.\nPush less indicate society bring short big.\nAppear learn themselves feel. Safe art have official support bring.",
+        "bio": "Thought quite rather shake ten. When cold as believe. My reduce trip financial true. Hundred media player policy history provide."
+    },
+    "currency": [
+        "VEF",
+        "Venezuelan bolívar"
+    ]
+}
