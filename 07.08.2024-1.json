@@ -1,0 +1,25 @@
+{
+    "name": "Michael Ray",
+    "age": 53,
+    "address": {
+        "street": "Lopez Lane",
+        "city": "New Alex",
+        "state": "Idaho",
+        "zip": "68803"
+    },
+    "contact": {
+        "phone": "863.535.0496x0683",
+        "servicePhone": "800926467"
+    },
+    "birthday": "1972-18-04",
+    "ip": "101.236.124.208",
+    "foo": "bar",
+    "profile": {
+        "about": "Inside certainly medical some. Hear here term oil audience feeling environmental. Test nothing often give special represent.\nYour able light area.",
+        "bio": "Identify at experience of meeting open. Use us control test option.\nPast success black everybody government cold option. Remain apply relate than so again. Fast set tax she back learn kind."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
